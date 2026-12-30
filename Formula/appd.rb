@@ -1,29 +1,29 @@
-# Written by the release of appd 0.1.1: change framework/cli/release.mjs there.
+# Written by the release of appd 0.1.2: change framework/cli/release.mjs there.
 class Appd < Formula
   desc "Framework for applications made of components, on workerd"
   homepage "https://github.com/nimbusxr/appd"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/nimbusxr/appd/releases/download/v0.1.1/appd_0.1.1_darwin_arm64.tar.gz"
-      sha256 "96645080768371f667fe89387fac54a039cc0deb0f6b03764c40627c181fa545"
+      url "https://github.com/nimbusxr/appd/releases/download/v0.1.2/appd_0.1.2_darwin_arm64.tar.gz"
+      sha256 "5076bd754af5d09f71f41b213d93084e116c7947ffe3dafa4fe5ce299ce6e8f6"
     end
     on_intel do
-      url "https://github.com/nimbusxr/appd/releases/download/v0.1.1/appd_0.1.1_darwin_amd64.tar.gz"
-      sha256 "6557936ee60acaf14838c9dc32f967ee0dcedd7bc26d8377c7fe76674a121127"
+      url "https://github.com/nimbusxr/appd/releases/download/v0.1.2/appd_0.1.2_darwin_amd64.tar.gz"
+      sha256 "a630ac2e4d30365f3d6649a4e0dc9dafd441993e5ee276cf1d6fc378982709e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nimbusxr/appd/releases/download/v0.1.1/appd_0.1.1_linux_arm64.tar.gz"
-      sha256 "c4abf67979764d208ff91ee715ade5a05e5c46d5da47e0375261cc9ea11e53c7"
+      url "https://github.com/nimbusxr/appd/releases/download/v0.1.2/appd_0.1.2_linux_arm64.tar.gz"
+      sha256 "30abd239d207661be38f03f89703d4cb07a48046845a1305c23c83e6fdd32d38"
     end
     on_intel do
-      url "https://github.com/nimbusxr/appd/releases/download/v0.1.1/appd_0.1.1_linux_amd64.tar.gz"
-      sha256 "228b37c0941cef9aee9a80aa023ff0afe8d87e01339010455bddd4c20b44c5b7"
+      url "https://github.com/nimbusxr/appd/releases/download/v0.1.2/appd_0.1.2_linux_amd64.tar.gz"
+      sha256 "cea9e4865cee87fd8f7889b69a2103fcd864ff21d39867f8e6fa8f84c16ebac4"
     end
   end
 
